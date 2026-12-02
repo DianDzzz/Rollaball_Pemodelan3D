@@ -11,5 +11,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/MainMenu.unity
     guid: 570bd12c74ccc42478c1667ab5271572
+  - enabled: 1
+    path: Assets/Scenes/Minigame.unity
+    guid: 68e3d97a7d9f9b6478a94c3e53f193ba
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
